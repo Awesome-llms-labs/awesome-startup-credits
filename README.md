@@ -93,6 +93,7 @@ SaaS and developer-tool credits and discounts. Audit your stack first, then clai
 - [PostHog for Startups](https://posthog.com/startups) `(verified)` — **$50,000 in credits (12 months) + $12,000 in partner benefits** — Product analytics credits for early-stage startups.
 - [Sentry for Startups](https://sentry.io/for/startups/) `(unverified)` — **Reported by third parties as up to $5,000 for 12 months — not confirmed** — Error-tracking credits for early-stage startups.
 - [Stripe Atlas](https://stripe.com/atlas) `(verified)` — **$2,500 in Stripe product credits (first year) + $50K+ in partner discounts** — Incorporation program bundling Stripe product credits and partner offers with Delaware C-corp/LLC formation.
+- [Truto for Startups](https://truto.one/startups) `(verified)` — **$10,000 in credits for 6 months** — Connect your product and AI agents to any app with 1,400+ connectors: MCP servers, pass-through APIs and unified APIs. For startups in a recognized accelerator (YC, Techstars or other) with under $10M raised. Credits pay for the Pro add-on and API calls.
 
 ---
 
