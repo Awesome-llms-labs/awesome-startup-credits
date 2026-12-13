@@ -1,6 +1,6 @@
 # Awesome Startup Credits [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![entries](https://img.shields.io/badge/entries-71-blue)](data/startup-credits.json) [![verified](https://img.shields.io/badge/verified-54-brightgreen)](data/startup-credits.json) [![unverified](https://img.shields.io/badge/unverified-17-orange)](data/startup-credits.json) [![license](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
+[![entries](https://img.shields.io/badge/entries-72-blue)](data/startup-credits.json) [![verified](https://img.shields.io/badge/verified-55-brightgreen)](data/startup-credits.json) [![unverified](https://img.shields.io/badge/unverified-17-orange)](data/startup-credits.json) [![license](https://img.shields.io/badge/license-MIT-lightgrey)](LICENSE)
 
 > Startup founders can access **thousands of dollars in cloud, AI, and software credits** — plus non-dilutive cash grants — to extend their runway without giving up equity. This list tracks every notable program as of **September 2026**, with amounts quoted from the official program page where shown, and honest flags where they weren't.
 
@@ -59,6 +59,7 @@ Model and AI-infrastructure credits. Several run official programs but publish n
 - [AssemblyAI Startup Program](https://www.assemblyai.com/contact/startup-program) `(verified)` — **12 months of recurring free credits (amount not published)** — A year of recurring voice-AI API credits: speech-to-text, streaming speech-to-text, and dictation APIs.
 - [Baseten AI Startup Program](https://www.baseten.co/startup-program/) `(verified)` — **Up to $25K (Dedicated Inference/Training) + $2.5K (Model APIs)** — Up to $27.5K combined credits plus priority support, exclusive events, and GTM support for AI-first startups.
 - [Cohere Startup Program](https://cohere.com/startup-program) `(unverified)` — **Unknown — no figure published on current pages** — Startup program announced June 2024 for early-stage companies using AI.
+- [Creditable Builder Program](https://creditable.vc/apply) `(verified)` — **$200/month funded AI plan under a proposed 7% equity partnership** — Builders worldwide can apply at any stage. A separate agreement is required and additional credits depend on provider eligibility.
 - [Deepgram for Startups](https://deepgram.com/startup-program) `(verified)` — **Up to $100K in credits, usable within 12 months** — Up to $100K in credits for speech-to-text, text-to-speech, and Voice Agent APIs.
 - [ElevenLabs Grants](https://elevenlabs.io/grants) `(unverified)` — **Reported as 12 months of the Scale plan (33M characters) — not officially confirmed** — Startup grants covering ElevenLabs voice AI usage, reportedly a year of the Scale plan.
 - [Fireworks AI — Fireworks for Startups](https://fireworks.ai/startups) `(verified)` — **'Build credits' — amount not published on the official page** — Startup build credits covering inference, image generation, speech-to-text, embeddings, fine-tuning, and on-demand GPU deployments.

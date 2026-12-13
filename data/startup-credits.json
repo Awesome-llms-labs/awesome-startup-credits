@@ -264,6 +264,18 @@
     "verified_date": ""
   },
   {
+    "amount": "$200/month funded AI plan under a proposed 7% equity partnership",
+    "category": "ai_api",
+    "description": "Selected builders get an AI plan and private network access. Additional startup credits depend on provider eligibility.",
+    "eligibility": "Individuals or teams with an idea or project at any stage, in any sector or country, can apply. A deck is optional.",
+    "id": "creditable-builder-program",
+    "name": "Creditable Builder Program",
+    "notes": "A separate signed agreement is required. No cash check amount or duration is published. Application alone gives no entitlement to credits.",
+    "url": "https://creditable.vc/apply",
+    "verified": true,
+    "verified_date": "2026-12-13"
+  },
+  {
     "amount": "Up to $100K in credits, usable within 12 months",
     "category": "ai_api",
     "description": "Up to $100K in credits for speech-to-text, text-to-speech, and Voice Agent APIs.",
