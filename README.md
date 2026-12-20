@@ -91,6 +91,7 @@ SaaS and developer-tool credits and discounts. Audit your stack first, then clai
 - [Mixpanel for Startups](https://docs.mixpanel.com/docs/pricing/startup-program) `(verified)` — **Free Startup Plan for 12 months (1B events/yr, 500K session replays)** — A free year of Mixpanel's Startup Plan (not a credit pool).
 - [Notion for Startups](https://www.notion.com/startups) `(verified)` — **3-6 months free with Notion AI (valued up to $12,000 for 100 employees)** — Free Notion workspace with Notion AI for early-stage startups.
 - [PostHog for Startups](https://posthog.com/startups) `(verified)` — **$50,000 in credits (12 months) + $12,000 in partner benefits** — Product analytics credits for early-stage startups.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [Sentry for Startups](https://sentry.io/for/startups/) `(unverified)` — **Reported by third parties as up to $5,000 for 12 months — not confirmed** — Error-tracking credits for early-stage startups.
 - [Stripe Atlas](https://stripe.com/atlas) `(verified)` — **$2,500 in Stripe product credits (first year) + $50K+ in partner discounts** — Incorporation program bundling Stripe product credits and partner offers with Delaware C-corp/LLC formation.
 
