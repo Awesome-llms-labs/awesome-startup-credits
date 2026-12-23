@@ -15,7 +15,7 @@ Thanks for helping keep this list honest — credit programs change amounts, tie
 1. Add the entry to the right section of `README.md`, keeping alphabetical-ish grouping sensible (sections are roughly ordered by prominence, not strictly alphabetical).
 2. Add the matching object to `data/startup-credits.json` with fields: `id` (slug), `name`, `url`, `category` (one of `cloud_infra`, `ai_api`, `software_devtools`, `cash_grants`), `amount`, `description`, `eligibility`, `verified` (boolean — true **only** if you personally checked the official program page), `verified_date` (`YYYY-MM-DD`), `notes`.
 3. If the entry changes a status (shutdown, acquisition, sunset), update `docs/status-changes.md` too.
-4. Make sure CI passes: JSON validation and the lychee link check run on every PR.
+4. Make sure CI passes: JSON validation and the lychee link check on the links your PR adds or changes (existing dead links don't block PRs; a weekly scan tracks them in one "Dead links report" issue).
 
 ## Updating or removing entries
 
