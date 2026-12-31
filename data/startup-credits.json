@@ -588,6 +588,18 @@
     "verified_date": "2026-09-29"
   },
   {
+    "amount": "12,000 vCPU-minutes free every month (worth $12)",
+    "category": "software_devtools",
+    "description": "Managed Linux runners for GitHub Actions, as a general free tier for every account, not startup-specific.",
+    "eligibility": "Anyone who signs in with a GitHub account; no card needed for the free minutes.",
+    "id": "zipline-free-tier",
+    "name": "Zipline — Free runner minutes",
+    "notes": "Valid on every runner size, 2 to 64 vCPU. After the free minutes the price is $0.001 per vCPU-minute; without a card, jobs wait until one is added.",
+    "url": "https://zipline.fast/pricing",
+    "verified": true,
+    "verified_date": "2026-12-28"
+  },
+  {
     "amount": "Not published on the official page (third parties claim $150K for ~6%)",
     "category": "cash_grants",
     "description": "Flagship accelerator with global founder programs; investment terms not published officially.",

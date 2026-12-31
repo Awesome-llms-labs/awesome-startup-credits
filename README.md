@@ -93,6 +93,7 @@ SaaS and developer-tool credits and discounts. Audit your stack first, then clai
 - [PostHog for Startups](https://posthog.com/startups) `(verified)` — **$50,000 in credits (12 months) + $12,000 in partner benefits** — Product analytics credits for early-stage startups.
 - [Sentry for Startups](https://sentry.io/for/startups/) `(unverified)` — **Reported by third parties as up to $5,000 for 12 months — not confirmed** — Error-tracking credits for early-stage startups.
 - [Stripe Atlas](https://stripe.com/atlas) `(verified)` — **$2,500 in Stripe product credits (first year) + $50K+ in partner discounts** — Incorporation program bundling Stripe product credits and partner offers with Delaware C-corp/LLC formation.
+- [Zipline — Free runner minutes](https://zipline.fast/pricing) `(verified)` — **12,000 vCPU-minutes free every month (worth $12)** — Managed Linux runners for GitHub Actions, as a general free tier for every account, not startup-specific.
 
 ---
 
